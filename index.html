@@ -1,22 +1,24 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
-    href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Inconsolata:wght@200..900&display=swap"
-    rel="stylesheet">
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Inconsolata:wght@200..900&display=swap"
+        rel="stylesheet">
     <link rel="stylesheet" href="style.css">
-    <title>12 Projects Portfolio</title>
+    <title>Projects Portfolio</title>
 </head>
+
 <body>
     <!-- Navigation -->
     <header>
         <nav class="navbar">
             <a href="#" class="logo">MyPortfolio</a>
-    
+
             <ul class="nav-links">
                 <li><a href="#home">Home</a></li>
                 <li><a href="#projects">Projects</a></li>
@@ -25,26 +27,26 @@
             </ul>
         </nav>
     </header>
-    
+
     <main>
         <!-- Hero Section -->
         <section id="home" class="hero">
             <p class="eyebrow">MY DEVELOPMENT JOURNEY</p>
-    
+
             <h1>Turning ideas into <span>web projects.</span></h1>
-    
+
             <p class="hero-description">
                 Hi! I'm a developer learning by building practical,
                 interactive applications with HTML, CSS, and JavaScript.
                 Explore the projects I've created along the way.
             </p>
-    
+
             <a href="#projects" class="button">Explore My Projects</a>
         </section>
-    
+
         <div class="project-controls">
             <input type="search" id="project-search" placeholder="Search projects..." aria-label="Search projects">
-        
+
             <div class="filter-buttons" aria-label="Filter projects">
                 <button class="filter-btn active" data-category="all">All</button>
                 <button class="filter-btn" data-category="utility">Utilities</button>
@@ -52,7 +54,7 @@
                 <button class="filter-btn" data-category="app">Apps</button>
             </div>
         </div>
-        
+
         <p id="project-count" aria-live="polite"></p>
 
         <!-- Projects Section -->
@@ -62,12 +64,12 @@
                     <p class="eyebrow">WHAT I'VE BUILT</p>
                     <h2>My Projects</h2>
                 </div>
-    
+
                 <p>12 projects. One learning journey.</p>
             </div>
-    
+
             <div class="project-grid">
-    
+
                 <article class="project-card" data-category="utility">
                     <div class="project-icon">🧮</div>
                     <h3>Calculator</h3>
@@ -77,17 +79,19 @@
                         <a href="https://github.com/smbazumu/Calculator" class="text-link project-code">View Code ↗</a>
                     </div>
                 </article>
-    
+
                 <article class="project-card" data-category="utility">
                     <div class="project-icon">🔐</div>
                     <h3>Password Generator</h3>
                     <p>Generate random passwords with customizable options.</p>
                     <div class="project-links">
-                        <a href="https://smbazumu.github.io/Password-Generator/" class="button project-demo">Live Demo</a>
-                        <a href="https://github.com/smbazumu/Password-Generator" class="text-link project-code">View Code ↗</a>
+                        <a href="https://smbazumu.github.io/Password-Generator/" class="button project-demo">Live
+                            Demo</a>
+                        <a href="https://github.com/smbazumu/Password-Generator" class="text-link project-code">View
+                            Code ↗</a>
                     </div>
                 </article>
-    
+
                 <article class="project-card" data-category="app">
                     <div class="project-icon">📝</div>
                     <h3>To-Do List</h3>
@@ -97,7 +101,7 @@
                         <a href="https://github.com/smbazumu/To-Do-List" class="text-link project-code">View Code ↗</a>
                     </div>
                 </article>
-    
+
                 <article class="project-card" data-category="app">
                     <div class="project-icon">🧠</div>
                     <h3>Quiz App</h3>
@@ -107,90 +111,101 @@
                         <a href="https://github.com/smbazumu/Quiz-App" class="text-link project-code">View Code ↗</a>
                     </div>
                 </article>
-    
+
                 <article class="project-card" data-category="app">
                     <div class="project-icon">⏱️</div>
                     <h3>Clock / Stopwatch</h3>
                     <p>Display the time and measure elapsed time with a stopwatch.</p>
                     <div class="project-links">
                         <a href="https://smbazumu.github.io/Clock-Stopwatch/" class="button project-demo">Live Demo</a>
-                        <a href="https://github.com/smbazumu/Clock-Stopwatch" class="text-link project-code">View Code ↗</a>
+                        <a href="https://github.com/smbazumu/Clock-Stopwatch" class="text-link project-code">View Code
+                            ↗</a>
                     </div>
                 </article>
-    
+
                 <article class="project-card" data-category="app">
                     <div class="project-icon">💰</div>
                     <h3>Expense Tracker</h3>
                     <p>Record expenses and see where your money goes.</p>
                     <div class="project-links">
                         <a href="https://smbazumu.github.io/Expense-Tracker/" class="button project-demo">Live Demo</a>
-                        <a href="https://github.com/smbazumu/Expense-Tracker" class="text-link project-code">View Code ↗</a>
+                        <a href="https://github.com/smbazumu/Expense-Tracker" class="text-link project-code">View Code
+                            ↗</a>
                     </div>
                 </article>
-    
+
                 <article class="project-card" data-category="game">
                     <div class="project-icon">✊</div>
                     <h3>Rock Paper Scissors</h3>
                     <p>Play against the computer and keep score.</p>
                     <div class="project-links">
-                        <a href="https://smbazumu.github.io/Rock-Paper-Scissors/" class="button project-demo">Live Demo</a>
-                        <a href="https://github.com/smbazumu/Rock-Paper-Scissors" class="text-link project-code">View Code ↗</a>
+                        <a href="https://smbazumu.github.io/Rock-Paper-Scissors/" class="button project-demo">Live
+                            Demo</a>
+                        <a href="https://github.com/smbazumu/Rock-Paper-Scissors" class="text-link project-code">View
+                            Code ↗</a>
                     </div>
                 </article>
-    
+
                 <article class="project-card" data-category="game">
                     <div class="project-icon">🥁</div>
                     <h3>Virtual Drum Machine</h3>
                     <p>Play drum sounds using your keyboard or mouse.</p>
                     <div class="project-links">
-                        <a href="https://smbazumu.github.io/Virtual-Drum-Machine/" class="button project-demo">Live Demo</a>
-                        <a href="https://github.com/smbazumu/Virtual-Drum-Machine" class="text-link project-code">View Code ↗</a>
+                        <a href="https://smbazumu.github.io/Virtual-Drum-Machine/" class="button project-demo">Live
+                            Demo</a>
+                        <a href="https://github.com/smbazumu/Virtual-Drum-Machine" class="text-link project-code">View
+                            Code ↗</a>
                     </div>
                 </article>
-    
+
                 <article class="project-card" data-category="utility">
                     <div class="project-icon">📏</div>
                     <h3>Unit Converter</h3>
                     <p>Convert measurements between different units.</p>
                     <div class="project-links">
                         <a href="https://smbazumu.github.io/Unit-Converter/" class="button project-demo">Live Demo</a>
-                        <a href="https://github.com/smbazumu/Unit-Converter" class="text-link project-code">View Code ↗</a>
+                        <a href="https://github.com/smbazumu/Unit-Converter" class="text-link project-code">View Code
+                            ↗</a>
                     </div>
                 </article>
-    
+
                 <article class="project-card" data-category="utility">
                     <div class="project-icon">🔑</div>
                     <h3>Random Password Phrase Generator</h3>
                     <p>Create memorable passphrases with customizable options.</p>
                     <div class="project-links">
-                        <a href="https://smbazumu.github.io/Random-Phrase-Password-Generator/" class="button project-demo">Live Demo</a>
-                        <a href="https://github.com/smbazumu/Random-Phrase-Password-Generator" class="text-link project-code">View Code ↗</a>
+                        <a href="https://smbazumu.github.io/Random-Phrase-Password-Generator/"
+                            class="button project-demo">Live Demo</a>
+                        <a href="https://github.com/smbazumu/Random-Phrase-Password-Generator"
+                            class="text-link project-code">View Code ↗</a>
                     </div>
                 </article>
-    
+
                 <article class="project-card" data-category="utility">
                     <div class="project-icon">🎂</div>
                     <h3>Age Calculator</h3>
                     <p>Calculate age using a date of birth.</p>
                     <div class="project-links">
                         <a href="https://smbazumu.github.io/Age-Calculator/" class="button project-demo">Live Demo</a>
-                        <a href="https://github.com/smbazumu/Age-Calculator" class="text-link project-code">View Code ↗</a>
+                        <a href="https://github.com/smbazumu/Age-Calculator" class="text-link project-code">View Code
+                            ↗</a>
                     </div>
                 </article>
-    
+
                 <article class="project-card" data-category="utility">
                     <div class="project-icon">🧾</div>
                     <h3>Tip Calculator</h3>
                     <p>Calculate tips and split a bill between people.</p>
                     <div class="project-links">
                         <a href="https://smbazumu.github.io/Tip-Calculator/" class="button project-demo">Live Demo</a>
-                        <a href="https://github.com/smbazumu/Tip-Calculator" class="text-link project-code">View Code ↗</a>
+                        <a href="https://github.com/smbazumu/Tip-Calculator" class="text-link project-code">View Code
+                            ↗</a>
                     </div>
                 </article>
-    
+
             </div>
         </section>
-    
+
         <!-- About Section -->
         <section id="about" class="about-section">
             <p class="eyebrow">A LITTLE ABOUT ME</p>
@@ -201,7 +216,7 @@
                 logic, user interfaces, and interactive web development.
             </p>
         </section>
-    
+
         <!-- Contact Section -->
         <section id="contact" class="contact-section">
             <p class="eyebrow">LET'S CONNECT</p>
@@ -213,11 +228,12 @@
             <a href="https://github.com/smbazumu" class="button github-link">Visit My GitHub</a>
         </section>
     </main>
-    
+
     <!-- Footer -->
     <footer>
         <p>&copy; <span id="year"></span> My Portfolio. Built with HTML, CSS, and JavaScript.</p>
     </footer>
     <script src="index.js"></script>
 </body>
+
 </html>
